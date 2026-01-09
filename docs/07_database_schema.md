@@ -40,14 +40,16 @@ Relationships:
 
 Stores user account information.
 
-| Column | Type | Constraints |
-|------|----|------------|
-| id | BIGSERIAL | Primary Key |
-| email | VARCHAR(255) | Unique, Not Null |
-| password | VARCHAR(255) | Not Null |
-| role | VARCHAR(50) | Not Null |
-| created_at | TIMESTAMP | Not Null |
-| updated_at | TIMESTAMP | Not Null |
+| Column     | Type         | Constraints |
+|------------|--------------|------------|
+| id         | BIGSERIAL    | Primary Key |
+| email      | VARCHAR(255) | Unique, Not Null |
+| password   | VARCHAR(255) | Not Null |
+| firstName  | VARCHAR(100) | Not Null |
+| lastName   | VARCHAR(100) | Not Null |
+| role       | VARCHAR(50)  | Not Null |
+| created_at | TIMESTAMP    | Not Null |
+| updated_at | TIMESTAMP    | Not Null |
 
 ---
 
